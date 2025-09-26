@@ -77,7 +77,7 @@ const TestimonialsCarousel = () => {
                                 What Our Users Say
                         </h2>
                         <p className="text-muted-foreground font-medium text-center mb-8">
-                                Here's what our users have to say about their experience with CareSync. Their feedback helps us improve and innovate continuously.
+                                Here's what our users have to say about their experience with MatchMyResume. Their feedback helps us improve and innovate continuously.
                         </p>
 
                         <Carousel
